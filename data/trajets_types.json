@@ -1,0 +1,17 @@
+{
+  "urbain": {
+    "distance": 20,
+    "trafic": "dense",
+    "declivite": 2
+  },
+  "autoroute": {
+    "distance": 100,
+    "trafic": "fluide",
+    "declivite": 0
+  },
+  "montagne": {
+    "distance": 60,
+    "trafic": "moyen",
+    "declivite": 8
+  }
+}
